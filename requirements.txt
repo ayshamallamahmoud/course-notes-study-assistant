@@ -1,3 +1,5 @@
 scikit-learn
 pypdf
 mcp
+google-genai
+python-dotenv
