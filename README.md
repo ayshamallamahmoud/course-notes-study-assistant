@@ -105,5 +105,5 @@ These tests demonstrate observed execution behavior rather than a comprehensive 
 
 - Aysha Mallamahmoud — 230610013
 - Sudenaz Karabulut — 220610017
-- Feyza Tiryaki — 230610052
+- Feyza Betül Tiryaki — 230610052
 - Aylin Yüksel — 220610036
